@@ -1,0 +1,43 @@
+@import './variables.css';
+@import './base.css';
+@import './components.css';
+
+:root {
+  --sidebar-collapsed-width: 80px;
+}
+
+#app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  background-color: var(--bg-color);
+  padding: 40px;
+  overflow-y: auto;
+}
+
+/* Page Layouts */
+.page-header {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 32px;
+  color: var(--text-primary);
+}
+
+.page-actions {
+  display: flex;
+  gap: 16px;
+}
+
+/* Layouts */
+.page-title {
+  color: var(--text-primary);
+  font-weight: 800;
+}

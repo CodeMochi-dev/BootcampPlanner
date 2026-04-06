@@ -1,0 +1,36 @@
+:root {
+  /* Colors - High Contrast Dark Theme */
+  --primary-color: #818cf8;
+  --primary-hover: #a5b4fc;
+  --primary-light: rgba(129, 140, 248, 0.2);
+  
+  --secondary-color: #fb7185;
+  --secondary-hover: #fda4af;
+  
+  --bg-color: #020617; /* Deepest Navy/Black */
+  --surface-color: #0f172a; /* Slate Navy */
+  --surface-header: #0f172a;
+  --border-color: #1e293b;
+  
+  --text-primary: #ffffff; /* pure white for max visibility */
+  --text-secondary: #cbd5e1; /* very light slate */
+  --text-muted: #94a3b8;
+  
+  /* Status Colors */
+  --status-todo: #94a3b8;
+  --status-in-progress: #60a5fa;
+  --status-completed: #34d399;
+  --status-blocked: #f87171;
+  
+  /* Layout */
+  --sidebar-width: 280px;
+  --header-height: 70px;
+  --border-radius: 16px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.6), 0 2px 4px -1px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.7);
+  
+  /* Font */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
